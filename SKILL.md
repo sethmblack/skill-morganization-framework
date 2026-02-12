@@ -1,11 +1,9 @@
 ---
 name: morganization-framework
-description: Systematically reorganize chaotic, fragmented, or failing operations
-  into stable, rational structures through consolidation, governance, and decisive
-  management.
+description: Systematically reorganize chaotic, fragmented, or failing operations into stable, rational structures through consolidation, governance, and decisive management.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - escalation
